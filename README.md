@@ -24,4 +24,4 @@ Environment used: Python 3.13 (Colab default), PySpark / Spark 4.0.5 and OpenJDK
 
 ## Report
 
-The full report is available here: [Villa_49117A_market_basket_report.pdf](Villa_49117A_market_basket_report.pdf)
+The full report is available here: [Market_basket_analysis_Villa_49117A.pdf](Market_basket_analysis_Villa_49117A.pdf)
