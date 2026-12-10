@@ -21,3 +21,7 @@ Each movie of the [IMDB Top 1000 dataset](https://www.kaggle.com/datasets/harshi
 Click the badge above to open the notebook in Google Colab, select Runtime → Run all, and enter your own Kaggle username and API key when asked (a free Kaggle account is needed; the credentials are not stored in the notebook). The dataset is downloaded automatically.
 
 Environment used: Python 3.13 (Colab default), PySpark / Spark 4.0.5 and OpenJDK 21 (both installed by the notebook).
+
+## Report
+
+The full report is available here: [Villa_49117A_market_basket_report.pdf](Villa_49117A_market_basket_report.pdf)
